@@ -1,0 +1,6 @@
+name = "ds-vault-contracts"
+defaultTargets = ["Vaults"]
+
+[[lean_lib]]
+name = "Vaults"
+leanOptions = { warningAsError = true }
